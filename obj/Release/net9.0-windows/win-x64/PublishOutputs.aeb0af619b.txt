@@ -1,4 +1,0 @@
-C:\Users\z1705\RiderProjects\LibSolutions\AlbionPacketInspector\publish\AlbionPacketInspector.pdb
-C:\Users\z1705\RiderProjects\LibSolutions\AlbionPacketInspector\publish\LibAlbionProtocol.pdb
-C:\Users\z1705\RiderProjects\LibSolutions\AlbionPacketInspector\publish\LibNetWork.pdb
-C:\Users\z1705\RiderProjects\LibSolutions\AlbionPacketInspector\publish\AlbionPacketInspector.exe
